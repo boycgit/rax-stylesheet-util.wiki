@@ -2,7 +2,8 @@
 ## 首先解析 css
 
 ```js
- css.parse('body { font-size: 16px; }');
+ css.parse('body { font-size: 16px; }'); 
+/** 以下是解析出来的结果
  {
         "type": "stylesheet",
         "stylesheet": {
@@ -44,5 +45,5 @@
             "parsingErrors": []
         }
     }
-
+**/
 ```
